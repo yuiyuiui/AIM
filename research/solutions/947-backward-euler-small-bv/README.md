@@ -12,8 +12,10 @@ Space remains continuous. A finite upwind chain with variable inflow gives the r
 
 OpenAI Codex developed the mathematical argument, ran exploratory numerical checks, drafted the manuscript and checked the proof.
 
+Revision of December 27, 2026. The first version inverted an exponential weight incorrectly in the estimate of the inlet error. The revised proof uses the increasing weight $e^j$, includes the factor $e$ from the preceding site, and adjusts the comparison region accordingly. The theorem and its hypotheses are unchanged.
+
 **Keywords**
 
 Backward Euler, hyperbolic conservation laws, small total variation, semidiscrete upwind scheme, variable inflow, Liu admissibility.
 
-The AI4MResearch release is at commit `65e152a67ad65e809330825c4c2149b63e2d64df`.
+The AI4MResearch release is at commit `8fd37164e674c6683a4960f58611e1608ddbf4fe`.
